@@ -1,18 +1,27 @@
+# Kristiāna portfolio
 
-# Web Portfolio
+Mana portfolio vietne, kurā apkopoti programmēšanas mācību laikā izveidotie projekti.
 
-**Autors:** Kristiāns Štībelis
+## Portfolio
 
-## Projekta apraksts
-Šajā repozitorijā apkopoti mani HTML un CSS mācību darbi.
+[Atvērt portfolio](https://kristiksons.github.io/web-portfolio/)
 
-## Mapju struktūra
-- `vizitkarte/` – pirmais HTML vizītkartes darbs.
-- `profils/` – profila lapa ar HTML un CSS.
-- `melnraksti/` – melnraksti, kas netiek pievienoti Git.
+## Mani projekti
+
+1. **HTML vizītkarte** – mana personīgā vizītkarte.
+2. **Profila lapa** – lapa ar informāciju par mani.
+3. **Uzdevumu saraksts (N11)** – uzdevumu pievienošana, atzīmēšana un dzēšana.
+4. **Hobiju saraksts (N12)** – dinamisks saraksts ar masīviem un JavaScript.
+5. **Uzdevumu saraksts (N13)** – uzdevumi objektu masīvā ar saglabāšanu localStorage.
 
 ## Izmantotās tehnoloģijas
-- HTML5
-- CSS3
-- Git
-- GitHub
+
+- HTML
+- CSS
+- JavaScript
+- Git un GitHub
+- GitHub Pages
+
+## Autors
+
+Kristiāns Štībelis
