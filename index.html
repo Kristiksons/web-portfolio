@@ -4,24 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kristiāna portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
+    <header class="header">
         <h1>Kristiāns Štībelis</h1>
         <p>Mana darbu portfolio vietne</p>
     </header>
 
-    <main>
+    <main class="container">
         <h2>Mani darbi</h2>
+        <p class="apraksts">Šeit vari apskatīt manus izveidotos projektus.</p>
 
-        <ul>
-            <li><a href="vizitkarte/index.html">Mana HTML vizītkarte</a></li>
-            <li><a href="profils/index.html">Mana profila lapa</a></li>
-            <li><a href="todo/index.html">Mans uzdevumu saraksts</a></li>
-            <li><a href="hobiji/index.html">Mani hobiji</a></li>
-            <li><a href="uzdevumi/index.html">Mani uzdevumi</a></li>
-        </ul>
+        <div class="darbi">
+            <a href="vizitkarte/index.html" class="karte">
+                <span>01</span>
+                <h3>HTML vizītkarte</h3>
+                <p>Mana pirmā HTML lapa.</p>
+            </a>
+
+            <a href="profils/index.html" class="karte">
+                <span>02</span>
+                <h3>Mans profils</h3>
+                <p>Informācija par mani.</p>
+            </a>
+
+            <a href="todo/index.html" class="karte">
+                <span>03</span>
+                <h3>Uzdevumu saraksts</h3>
+                <p>Interaktīvs uzdevumu saraksts.</p>
+            </a>
+
+            <a href="hobiji/index.html" class="karte">
+                <span>04</span>
+                <h3>Mani hobiji</h3>
+                <p>Dinamisks hobiju saraksts.</p>
+            </a>
+
+            <a href="uzdevumi/index.html" class="karte">
+                <span>05</span>
+                <h3>Uzdevumi N13</h3>
+                <p>Uzdevumu saraksts ar saglabāšanu.</p>
+            </a>
+        </div>
     </main>
 
     <footer>
